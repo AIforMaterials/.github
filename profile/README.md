@@ -18,6 +18,7 @@ A basic working knowledge of Python and familiarity with materials chemistry or 
 - Course website: https://aiformaterials.github.io/
 - Lectures: https://aiformaterials.github.io/lectures/
 - Labs: https://aiformaterials.github.io/labs/
+- Further reading: https://aiformaterials.github.io/reading/
 
 ## Getting involved
 
