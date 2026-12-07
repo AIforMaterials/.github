@@ -4,7 +4,7 @@
 [![Made with Python](https://img.shields.io/badge/Made%20with-Python-blue)](https://www.python.org/)
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
-This organisation hosts resources for _AI for Materials_ (MATE70026), a module in the [Department of Materials](https://www.imperial.ac.uk/materials/) at Imperial College London, and the accompanying book _Introduction to Artificial Intelligence for Materials_.
+This organisation hosts resources for _Artificial Intelligence for Materials_ (MATE70026), a module in the [Department of Materials](https://www.imperial.ac.uk/materials/) at Imperial College London, and the accompanying book.
 
 The material covers how composition, structure and property information can be represented for machine learning, and how to build, train, and evaluate models using open tools and public datasets.
 Recent developments, including generative models, large language models, and autonomous laboratories, are also discussed.
